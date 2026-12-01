@@ -1,0 +1,4 @@
+assets/raw/
+*.log
+.DS_Store
+.cursor/
